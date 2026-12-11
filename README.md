@@ -148,12 +148,12 @@ Available on Google Chrome and Microsoft Edge.
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=FFFFFF)
 ![HTML5](https://img.shields.io/badge/HTML5-FFFFFF?style=flat-square&logo=HTML5&logoColor=000000)
 ![Chromium](https://img.shields.io/badge/Chromium_MV3-000000?style=flat-square&logo=googlechrome&logoColor=FFFFFF)
 ![Chrome](https://img.shields.io/badge/Google_Chrome-000000?style=flat-square&logo=googlechrome&logoColor=FFFFFF)
 ![Edge](https://img.shields.io/badge/Microsoft_Edge-000000?style=flat-square&logo=microsoftedge&logoColor=FFFFFF)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=FFFFFF)
+![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=FFFFFF)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=FFFFFF)
 
 <br><br>
@@ -181,18 +181,18 @@ DESIGN ....... DARK-NEUTRAL · GEIST · LUCIDE
 <tr>
 <td valign="top">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bandai223&show_icons=true&include_all_commits=true&bg_color=000000&title_color=FFFFFF&icon_color=D71921&text_color=A3A3A3&border_color=262626&border_radius=0)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=bandai223&show_icons=true&include_all_commits=true&bg_color=000000&title_color=FFFFFF&icon_color=D71921&text_color=A3A3A3&border_color=262626&border_radius=0)](https://github.com/anuraghazra/github-readme-stats)
 
 </td>
 <td valign="top">
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bandai223&layout=compact&langs_count=5&bg_color=000000&title_color=FFFFFF&text_color=A3A3A3&border_color=262626&border_radius=0)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=bandai223&layout=compact&langs_count=5&bg_color=000000&title_color=FFFFFF&text_color=A3A3A3&border_color=262626&border_radius=0)](https://github.com/anuraghazra/github-readme-stats)
 
 </td>
 </tr>
 </table>
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=bandai223&bg_color=000000&color=FFFFFF&line=D71921&point=FFFFFF&area=true&area_color=262626&hide_border=true&title_color=FFFFFF)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bandai223&bg_color=000000&color=FFFFFF&line=D71921&point=FFFFFF&area=true&area_color=262626&hide_border=true&title_color=FFFFFF)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 </div>
 
