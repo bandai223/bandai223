@@ -17,11 +17,13 @@
 
 <!-- ══════════ DOT-MATRIX HEADER ══════════ -->
 
+<font size="6">
 <code>●●●○ ○●●○ ●○○● ●●●○ ○●●○ ●●● ○●●○ ○●●○ ●●●○</code><br>
 <code>●○○● ●○○● ●●○● ●○○● ●○○● ○●○ ●○○● ●○○● ○○○●</code><br>
 <code>●●●○ ●●●● ●○●● ●○○● ●●●● ○●○ ○○●○ ○○●○ ○●●○</code><br>
 <code>●○○● ●○○● ●○○● ●○○● ●○○● ○●○ ○●○○ ○●○○ ○○○●</code><br>
 <code>●●●○ ●○○● ●○○● ●●●○ ●○○● ●●● ●●●● ●●●● ●●●○</code>
+</font>
 
 <br>
 
@@ -174,25 +176,15 @@ DESIGN ....... DARK-NEUTRAL · GEIST · LUCIDE
 
 <br>
 
-## ● 04 — ACTIVITY.SYS
+## ● 04 — CONTRIBUTION.GRID
 
 <div align="center">
-<table>
-<tr>
-<td valign="top">
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=bandai223&show_icons=true&include_all_commits=true&bg_color=000000&title_color=FFFFFF&icon_color=D71921&text_color=A3A3A3&border_color=262626&border_radius=0)](https://github.com/anuraghazra/github-readme-stats)
+[![Contribution Grid](https://ghchart.rshah.org/D71921/bandai223)](https://github.com/bandai223)
 
-</td>
-<td valign="top">
+<br>
 
-[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=bandai223&layout=compact&langs_count=5&bg_color=000000&title_color=FFFFFF&text_color=A3A3A3&border_color=262626&border_radius=0)](https://github.com/anuraghazra/github-readme-stats)
-
-</td>
-</tr>
-</table>
-
-[![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bandai223&bg_color=000000&color=FFFFFF&line=D71921&point=FFFFFF&area=true&area_color=262626&hide_border=true&title_color=FFFFFF)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<sub>○ UNLIT ○ ○ ○ ● LIT ● — EVERY DOT IS A DAY OF WORK</sub>
 
 </div>
 
@@ -230,6 +222,6 @@ DESIGN ....... DARK-NEUTRAL · GEIST · LUCIDE
 
 <br><br>
 
-[ ↑ BACK TO TOP ](#pongpanot-saengkla)
+[![BACK TO TOP](https://img.shields.io/badge/BACK_TO_TOP-↑-000000?style=flat-square)](https://github.com/bandai223#pongpanot-saengkla)
 
 </div>
